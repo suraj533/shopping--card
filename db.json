@@ -1,0 +1,51 @@
+{
+  "card": [
+    {
+      "id": 1,
+      "productId": 1,
+      "productName": "mobile",
+      "price": 3000,
+      "quantity": 3
+    },
+    {
+      "id": "ffe8",
+      "productName": "TV",
+      "price": 3000,
+      "quantity": "3"
+    },
+    {
+      "id": "8e1a",
+      "productName": "charger",
+      "price": 3000,
+      "quantity": "3"
+    },
+    {
+      "id": "3ceb",
+      "productName": "watch",
+      "price": 3000,
+      "quantity": "3"
+    },
+    {
+      "id": "6016",
+      "productName": "mobile",
+      "price": 3000,
+      "quantity": ""
+    }
+  ],
+  "product": [
+    {
+      "id": "3ad5",
+      "getSubtotal": 6050,
+      "productName": "mobile",
+      "price": 3000,
+      "quantity": "2"
+    },
+    {
+      "id": "f25d",
+      "getSubtotal": 9050,
+      "productName": "TV",
+      "price": 3000,
+      "quantity": "3"
+    }
+  ]
+}
